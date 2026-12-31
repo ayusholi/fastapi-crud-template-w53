@@ -2,5 +2,5 @@
 
 ## [Unreleased]
 
-- add health check endpoint
-- Updated: 2026-12-29T14:00:05.626Z
+- use dependency injection pattern
+- Updated: 2026-12-31T14:00:01.042Z
