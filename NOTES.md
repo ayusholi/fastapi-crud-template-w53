@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-12-29T14:00:05.626Z
+Last updated: 2026-12-31T14:00:01.042Z
 
 ## Progress
 
-- improve test coverage for edge cases
+- correct sorting algorithm for edge cases
