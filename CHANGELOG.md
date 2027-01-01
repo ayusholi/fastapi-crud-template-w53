@@ -2,5 +2,5 @@
 
 ## [Unreleased]
 
-- use dependency injection pattern
-- Updated: 2026-12-31T14:00:01.042Z
+- update README with usage examples
+- Updated: 2027-01-01T14:00:00.859Z
