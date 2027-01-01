@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-12-31T14:00:01.042Z
+Last updated: 2027-01-01T14:00:00.859Z
 
 ## Progress
 
-- correct sorting algorithm for edge cases
+- add end-to-end test suite
